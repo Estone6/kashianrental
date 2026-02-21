@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07070A" />
+      <stop offset="1" stop-color="#0D0D12" />
+    </linearGradient>
+    <radialGradient id="glow" cx="72%" cy="26%" r="78%">
+      <stop offset="0" stop-color="rgba(212,175,55,0.22)"/>
+      <stop offset="0.55" stop-color="rgba(212,175,55,0.05)"/>
+      <stop offset="1" stop-color="rgba(212,175,55,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="none" stroke="rgba(212,175,55,0.55)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M272 544c82-108 192-164 348-164h358c192 0 338 58 472 158" />
+    <path d="M345 564c72-62 162-92 282-92h338c155 0 285 32 398 95" opacity="0.75"/>
+    <path d="M278 600h1044" opacity="0.35"/>
+    <circle cx="532" cy="600" r="56" />
+    <circle cx="1122" cy="600" r="56" />
+    <path d="M492 442h248" opacity="0.5"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+    <text x="120" y="165" font-size="28" fill="rgba(230,199,106,0.95)" letter-spacing="5">KCR " SELF DRIVE</text>
+    <text x="120" y="230" font-size="58" fill="#FFFFFF" font-weight="750">Hyundai Venue</text>
+    <text x="120" y="285" font-size="28" fill="rgba(255,255,255,0.72)">Compact SUV " City & highway " Varanasi</text>
+  </g>
+</svg>

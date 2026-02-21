@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07070A" />
+      <stop offset="1" stop-color="#0D0D12" />
+    </linearGradient>
+    <radialGradient id="glow" cx="25%" cy="22%" r="75%">
+      <stop offset="0" stop-color="rgba(212,175,55,0.22)"/>
+      <stop offset="0.55" stop-color="rgba(212,175,55,0.05)"/>
+      <stop offset="1" stop-color="rgba(212,175,55,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="none" stroke="rgba(212,175,55,0.55)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M270 545c80-105 185-160 330-160h380c185 0 325 55 470 155" />
+    <path d="M340 565c70-60 155-90 275-90h350c150 0 275 30 390 95" opacity="0.75"/>
+    <path d="M290 600h1030" opacity="0.35"/>
+    <circle cx="520" cy="600" r="58" />
+    <circle cx="1120" cy="600" r="58" />
+    <path d="M475 445h250" opacity="0.5"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+    <text x="120" y="165" font-size="28" fill="rgba(230,199,106,0.95)" letter-spacing="5">KCR • SELF DRIVE</text>
+    <text x="120" y="230" font-size="58" fill="#FFFFFF" font-weight="750">Hyundai Creta</text>
+    <text x="120" y="285" font-size="28" fill="rgba(255,255,255,0.72)">Premium SUV feel • Automatic comfort • Airport delivery</text>
+  </g>
+</svg>

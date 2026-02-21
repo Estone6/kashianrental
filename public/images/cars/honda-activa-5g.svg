@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07070A" />
+      <stop offset="1" stop-color="#0D0D12" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="30%" r="70%">
+      <stop offset="0" stop-color="rgba(212,175,55,0.22)"/>
+      <stop offset="0.55" stop-color="rgba(212,175,55,0.05)"/>
+      <stop offset="1" stop-color="rgba(212,175,55,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="none" stroke="rgba(212,175,55,0.55)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="380" cy="640" r="48" />
+    <circle cx="1220" cy="640" r="48" />
+    <path d="M380 592 L480 560 L720 540 L880 540 L1120 560 L1220 592" />
+    <path d="M480 560 L500 480 L520 440" opacity="0.8"/>
+    <path d="M720 540 L740 480 L760 440" opacity="0.8"/>
+    <path d="M880 540 L900 480 L920 440" opacity="0.8"/>
+    <path d="M1120 560 L1140 480 L1160 440" opacity="0.8"/>
+    <ellipse cx="800" cy="560" rx="220" ry="35" opacity="0.4"/>
+    <path d="M600 540 L1000 540" opacity="0.5"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+    <text x="120" y="165" font-size="28" fill="rgba(230,199,106,0.95)" letter-spacing="5">KCR " SELF DRIVE</text>
+    <text x="120" y="230" font-size="58" fill="#FFFFFF" font-weight="750">Honda Activa 5G</text>
+    <text x="120" y="285" font-size="28" fill="rgba(255,255,255,0.72)">Scooter rental " City lanes " Budget friendly</text>
+  </g>
+</svg>

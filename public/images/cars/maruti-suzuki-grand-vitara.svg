@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07070A" />
+      <stop offset="1" stop-color="#0D0D12" />
+    </linearGradient>
+    <radialGradient id="glow" cx="40%" cy="30%" r="78%">
+      <stop offset="0" stop-color="rgba(212,175,55,0.22)"/>
+      <stop offset="0.55" stop-color="rgba(212,175,55,0.05)"/>
+      <stop offset="1" stop-color="rgba(212,175,55,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="none" stroke="rgba(212,175,55,0.55)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M262 538c88-115 205-172 368-172h348c205 0 358 65 498 168" />
+    <path d="M338 558c76-66 172-98 298-98h318c168 0 308 36 425 102" opacity="0.75"/>
+    <path d="M265 598h1070" opacity="0.35"/>
+    <circle cx="518" cy="598" r="60" />
+    <circle cx="1138" cy="598" r="60" />
+    <path d="M458 428h272" opacity="0.5"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+    <text x="120" y="165" font-size="28" fill="rgba(230,199,106,0.95)" letter-spacing="5">KCR " SELF DRIVE</text>
+    <text x="120" y="230" font-size="58" fill="#FFFFFF" font-weight="750">Maruti Suzuki Grand Vitara</text>
+    <text x="120" y="285" font-size="28" fill="rgba(255,255,255,0.72)">Premium SUV " Hybrid option " Outstation ready</text>
+  </g>
+</svg>

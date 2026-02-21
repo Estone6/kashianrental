@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07070A" />
+      <stop offset="1" stop-color="#0D0D12" />
+    </linearGradient>
+    <radialGradient id="glow" cx="25%" cy="25%" r="70%">
+      <stop offset="0" stop-color="rgba(212,175,55,0.22)"/>
+      <stop offset="0.55" stop-color="rgba(212,175,55,0.05)"/>
+      <stop offset="1" stop-color="rgba(212,175,55,0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glow)"/>
+  <g fill="none" stroke="rgba(212,175,55,0.55)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M310 560c75-90 170-135 305-135h370c170 0 300 50 425 130" />
+    <path d="M375 578c68-58 150-85 265-85h340c135 0 255 28 360 85" opacity="0.75"/>
+    <path d="M310 608h1020" opacity="0.35"/>
+    <circle cx="555" cy="608" r="54" />
+    <circle cx="1085" cy="608" r="54" />
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
+    <text x="120" y="165" font-size="28" fill="rgba(230,199,106,0.95)" letter-spacing="5">KCR " SELF DRIVE</text>
+    <text x="120" y="230" font-size="58" fill="#FFFFFF" font-weight="750">Maruti Swift Dzire</text>
+    <text x="120" y="285" font-size="28" fill="rgba(255,255,255,0.72)">Compact sedan " City & highway " Automatic</text>
+  </g>
+</svg>
