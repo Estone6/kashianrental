@@ -272,6 +272,8 @@ export default function CarDetailsPage(props: { params: { slug: string } }) {
                   <li>
                     Basic verification at pickup (Varanasi / VNS delivery)
                   </li>
+                  <li>Pan card and one family members adhar card</li>
+                  <li>Learner&apos;s license is not allowed</li>
                 </ul>
                 <p className="mt-4 text-xs text-white/55">
                   Document requirements may vary slightly based on the booking
